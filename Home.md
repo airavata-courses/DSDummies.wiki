@@ -14,3 +14,5 @@ For this weather application we are using the following technology stack:
 ### Napkin Diagram:
 
 ![Napkin Diagram](https://github.com/airavata-courses/DSDummies/blob/main/Documentation/Napkin%20Diag/initial%20napkin%20diagram.jpeg)
+
+
