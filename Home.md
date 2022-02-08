@@ -47,6 +47,14 @@ This microservice is responsible for authenticating the user. For building this 
 
      * Run this URL to test : http://127.0.0.1:5678/isworking
 
+* Next, we have to start cache service:
+    * Make sure JDK 17.0.3 and Maven 3.8.3 have been installed and set in environment variables (PATH).
+    * If using Eclipse: go to the src/java/main -> com.distsystems.main package -> right-click the file WeatherDataCache Application. 
+    * Run as Java Application.
+    * If another IDE like VSC is being used, install Spring Intializr Extension. Application can be run using man spring-boot:run
+    * The app will run on : http://localhost:8080
+
+    * Run this URL to test : http://127.0.0.1:8080/isworking
 
 
 ### Docker
