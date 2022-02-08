@@ -38,7 +38,7 @@ This shall install the ReactJS app and will be running on localhost://3000
 This microservice is responsible for authenticating the user. For building this microservice we used expressJS from NodeJS and MongoDB as our database.
 
 * Thirdly, we need to run the Flask -app : 
-     * cd Data\Ingestor/ 
+     * >  cd Data\Ingestor/ 
      * conda env create -f environment.yml (setting up virtual env)
      * conda activate nexrad-env (activating env)
      * pip install -r requirements.txt
