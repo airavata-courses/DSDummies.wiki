@@ -2,7 +2,7 @@ This microservice is responsible for authenticating the user. For building this 
 
 The Authentication service has 4 routes:
 
-1) # /api/login
+# 1)  /api/login
 
 ### Request
 
@@ -29,3 +29,27 @@ The Authentication service has 4 routes:
     "__v": 0
 }
 ```
+
+# 2) /api/register
+
+### Request
+
+```
+{
+    "name" : "Parth Kapil",
+    "email" : "pkapil@iu.edu",
+    "password" : "123456",
+    "role" : "Admin"
+}
+```
+
+### Response
+```
+{
+    "ok": true
+}
+```
+
+# 3) /api/forgotpassword
+
+# 4) /api/updatepassword
