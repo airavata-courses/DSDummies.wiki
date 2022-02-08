@@ -1,1 +1,1 @@
-Technology stack.
+For the frontend
