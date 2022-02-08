@@ -15,7 +15,8 @@ The Authentication service has 4 routes:
 
 ### Response
 
-``{
+```
+{
     "_id": "61f9a2bb6b148fbd9f29e2c2",
     "name": "Parth Kapil",
     "email": "pkapil@iu.edu",
@@ -26,6 +27,5 @@ The Authentication service has 4 routes:
     "createdAt": "2022-02-01T21:14:35.243Z",
     "updatedAt": "2022-02-01T21:14:35.243Z",
     "__v": 0
-}`
-
+}
 ```
