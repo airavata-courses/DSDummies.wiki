@@ -39,7 +39,7 @@ Functionality to check if data is present in db or fetch from aws s3 bucket.
 
 ## APIs
 * IsWorking
-Basic testing of cache service server.
+1. Basic testing of cache service server.
 
 * getPlot and getVideo (post api - hit from frontend)
 1) Receive request.
