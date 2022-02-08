@@ -1,5 +1,7 @@
 This microservice lies in between the frontend and the flask API.
 
+# Basic Setup
+
 ## Language Used:
 Java
 
@@ -30,5 +32,21 @@ Maven
 * In java logs it will show mongodb as connected.
 * After execution entire application, data will be inserted into the database.
 
+
+# Functionalities
+
+Functionality to check if data is present in db or fetch from aws s3 bucket.
+
+## APIs
+* IsWorking
+Basic testing of cache service server.
+
+* getPlot and getVideo (post api - hit from frontend)
+1) Receive request.
+2) Create a slug from the request params using station. year, month, date and time.
+3) Check if slug is in db
+4) If weather data is present, return it to frontend.
+5) If not, then hit flask python api to fetch data from AWS S3.
+6) Receive response from Flask, save it to cache mongo database and send data to frontend to plot as image or video.
 
 
