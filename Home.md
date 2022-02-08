@@ -5,6 +5,7 @@ For this weather application we are using the following technology stack:
 2. NodeJS (Backend - AuthService)
 3. Java Springboot (Backend - CacheService)
 4. Python (Backend - Data Ingestor)
+5. MongoDB (Database)
 
 ## **Data Flow Diagram :**
 
