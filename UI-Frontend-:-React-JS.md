@@ -40,5 +40,6 @@ This can be checked with node -v command
 * The video shall take longer time to show the data.
 * If user selects the video mode, further time range needs to be selected from the drop down else the user will choose a particular time in hours and minutes.
 * After filling in these details, user has to click the "get plot" button.
-
+* A loader will display while the data is being fetched.
+* A popup shall appear which will display the fetched data in the form of the plot.
 
