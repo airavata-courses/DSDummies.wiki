@@ -46,3 +46,28 @@ This microservice is responsible for authenticating the user. For building this 
      * The app will run on : http://127.0.0.1:5678
 
      * Run this URL to test : http://127.0.0.1:5678/isworking
+
+
+
+### Docker
+
+* > cd Client
+   * make build
+* > cd ../Auth
+   * make build
+* > cd ../cache
+   * make build
+* > cd ../Data\Ingestor/ 
+   * make build
+* > cd ..
+* > make run-dev
+
+1. This shall spawn all the containers and then you would be able to open localhost://3000
+2. This shall open up a login page, if you're a first time user , then click on register.
+3. Once you register, go to login and put in your credentials.
+4. It shall open a US map with drop down boxes for data and time as well as specifying video option.  
+5. Put in the radar station name, date and time, choose if you want to select a video or not, then click on getplot.
+6. This will fetch you the result from the aws and show a plotted graph of the received data.
+
+## **Note :** Step 6 doesn't works yet on Docker, but the complete functionality works end to end perfectly on local, we're in the process of fixing it, but until that time, for grading , please refer to the local setup.
+
