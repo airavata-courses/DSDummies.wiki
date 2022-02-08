@@ -38,10 +38,10 @@ Maven
 Functionality to check if data is present in db or fetch from aws s3 bucket.
 
 ## APIs
-* IsWorking
+### IsWorking
 1. Basic testing of cache service server.
 
-* getPlot and getVideo (post api - hit from frontend)
+### getPlot and getVideo (post api - hit from frontend)
 1) Receive request.
 2) Create a slug from the request params using station. year, month, date and time.
 3) Check if slug is in db
@@ -49,4 +49,44 @@ Functionality to check if data is present in db or fetch from aws s3 bucket.
 5) If not, then hit flask python api to fetch data from AWS S3.
 6) Receive response from Flask, save it to cache mongo database and send data to frontend to plot as image or video.
 
+* getPlot :  
+**REQUEST**
 
+```
+{
+    "station": "KIND",
+    "year": "2009",
+    "month": "01",
+    "date": "01",
+    "hour": 15
+}
+```
+
+**Response**
+
+```
+{
+    "resp": "Base64 String"
+}
+```
+
+* getVideo : 
+
+**REQUEST**
+```
+{
+    "station": "KIND",
+    "year": "2009",
+    "month": "01",
+    "date": "01",
+    "hour": 15
+}
+```
+
+**Response**
+
+```
+{
+    "resp": "Base64 String"
+}
+```
