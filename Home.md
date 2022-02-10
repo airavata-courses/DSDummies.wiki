@@ -61,7 +61,7 @@ This microservice is responsible for authenticating the user. For building this 
 
 We just need to run the following script to run the entire application : 
 
-bash start.sh
+**> bash start.sh**
 
 If not using script, the following commands would work for deploying the application on docker as well:
 
