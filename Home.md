@@ -21,7 +21,7 @@ For this weather application we are using the following technology stack:
 
 ## Steps to install : 
 
-### Locally
+## Locally
 
 * Take the clone for https://github.com/airavata-courses/DSDummies.git
 * cd DSDummies/Client
@@ -57,7 +57,7 @@ This microservice is responsible for authenticating the user. For building this 
     * Run this URL to test : http://127.0.0.1:8080/isworking
 
 
-### Docker
+## Docker
 
 * > cd Client
    * make build
