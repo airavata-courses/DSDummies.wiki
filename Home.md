@@ -27,7 +27,7 @@ We just need to run the following script to run the entire application :
 
 **> bash start.sh**
 
-If not using script, the following commands would work for deploying the application on docker as well:
+Alternatively, if not using script or it doesn't runs for you, the following commands would work for deploying the application on docker as well:
 
 * > cd Client
    * make build
