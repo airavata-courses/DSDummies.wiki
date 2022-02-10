@@ -43,7 +43,8 @@ Alternatively, if not using script or it doesn't runs for you, the following com
    * make build
 * > cd ../cache.  ( You need to go into the "cache" directory )
    * make build
-* > cd ../Data\Ingestor/  ( You need to go into the "Data\Ingestor" directory )
+* > cd ..  ( You need to go into the "Data\Ingestor" directory )
+    cd Data\ Ingestor
    * make build
 * > cd ..
 * > make run-dev   (From root directory)
