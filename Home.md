@@ -44,7 +44,7 @@ Alternatively, if not using script or it doesn't runs for you, the following com
 * > cd ../cache.  ( You need to go into the "cache" directory )
    * make build
 * > cd ..  ( You need to go into the "Data\Ingestor" directory )
-    cd Data\ Ingestor
+   * cd Data\ Ingestor
    * make build
 * > cd ..
 * > make run-dev   (From root directory)
