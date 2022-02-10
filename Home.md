@@ -28,7 +28,7 @@ We just need to run the following script to run the entire application :
 * Create a new directory in your local machine
 * Open a terminal in the folder created above and run "git clone https://github.com/airavata-courses/DSDummies.git"
 * Type cd DSDummies (only folder in the directory)
-* Run the individual commands as listed or run the script.
+* Run the individual commands as listed or run the script inside the DSDummies directory.
 
 
 ### Directly execute script: 
