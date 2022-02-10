@@ -79,3 +79,5 @@ This microservice is responsible for authenticating the user. For building this 
 
 ## **Note :** Step 6 doesn't works yet on Docker, but the complete functionality works end to end perfectly on local, we're in the process of fixing it, but until that time, for grading , please refer to the local setup.
 
+## UPDATE: Complete dockerization of the application works and the above mentioned steps should be able to deploy our code on the docker and run in it. This is fixed by Issue #50 commit
+
