@@ -29,16 +29,16 @@ We just need to run the following script to run the entire application :
  
 Alternatively, if not using script or it doesn't runs for you, the following commands would work for deploying the application on docker as well:
 
-* > cd Client
+* > cd Client   ( You need to go into the "Client" directory )
    * make build
-* > cd ../Auth
+* > cd ../Auth.  ( You need to go into the "Auth" directory )
    * make build
-* > cd ../cache
+* > cd ../cache.  ( You need to go into the "cache" directory )
    * make build
-* > cd ../Data\Ingestor/ 
+* > cd ../Data\Ingestor/  ( You need to go into the "Data\Ingestor" directory )
    * make build
 * > cd ..
-* > make run-dev
+* > make run-dev   (From root directory)
 
 1. This shall spawn all the containers and then you would be able to open localhost://3000
 2. This shall open up a login page, if you're a first time user , then click on register.
