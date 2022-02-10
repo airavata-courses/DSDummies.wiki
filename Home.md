@@ -24,6 +24,14 @@ For this weather application we are using the following technology stack:
 ## Docker
 
 We just need to run the following script to run the entire application : 
+
+* Create a new directory in your local machine
+* Open a terminal in the folder created above and run "git clone https://github.com/airavata-courses/DSDummies.git"
+* Type cd DSDummies (only folder in the directory)
+* Run the individual commands as listed or run the script.
+
+
+### Directly execute script: 
 * > chmod 755 start.sh 
 * > ./start.sh
  
