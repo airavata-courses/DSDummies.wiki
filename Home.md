@@ -67,4 +67,4 @@ It is deployed on Jetstream. The link to access it :
                                            http://149.165.156.154:30500/
 
 
-We have deployed our microservices with Kubernetes on jetstream, with each instance running multiple instances. It includes both Merra and existing implementation of the Nexrad dataset.
+We have deployed our microservices with Kubernetes on jetstream, with each service running multiple instances. It includes both Merra and existing implementation of the Nexrad dataset.
