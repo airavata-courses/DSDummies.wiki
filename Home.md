@@ -64,4 +64,4 @@ Alternatively, if not using script or it doesn't runs for you, the following com
 
 It is deployed on Jetstream. The link to access it : 
 
-                                             [http://149.165.156.154:30500/](http://149.165.156.154:30500/)
+                                            [http://149.165.156.154:30500/](http://149.165.156.154:30500/)
