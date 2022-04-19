@@ -60,3 +60,8 @@ Alternatively, if not using script or it doesn't runs for you, the following com
 
 ## UPDATE: Complete dockerization of the application works and the above mentioned steps should be able to deploy our code on the docker and run in it. This is fixed by Issue #50 commit
 
+## Project 3 details
+
+It is deployed on Jetstream. The link to access it : 
+
+                                             [http://149.165.156.154:30500/](http://149.165.156.154:30500/)
