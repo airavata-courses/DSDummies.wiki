@@ -78,25 +78,31 @@ We have also implemented the RabbitMq changes on our system but we are facing is
 The branch for rabbitmq changes is: develop-rabbitmq
 To test the messaging queue, local testing can be done. For testing locally, all the services have to be up.
 
+Navigate to each of the folders and run the commands in order: 
+
 Frontend (reactjs):
-npm install
-npm start
+* npm install
+* npm start
 
 Api Gateway (nodejs):
-npm install
-node app.js
+* npm install
+* node app.js
 
 Auth Service (nodejs)
-npm install 
-npm start
+* npm install 
+* npm start
 
 Cache Service (Springboot):
-Run as java application using eclipse
+* Run as java application using eclipse
 
 Data Ingestor (python):
-cd Data\Ingestor/
-conda env create -f environment.yml (setting up virtual env)
-conda activate nexrad-env (activating env)
-pip install -r requirements.txt
-conda run -n nexrad-env --no-capture-output python3 main.py (starting flask server)
+* cd Data\Ingestor/
+* conda env create -f environment.yml (setting up virtual env)
+* conda activate nexrad-env (activating env)
+* pip install -r requirements.txt
+* conda run -n nexrad-env --no-capture-output python3 main.py (starting flask server)
 
+
+
+Completed items: 
+* 
