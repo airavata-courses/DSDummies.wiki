@@ -105,4 +105,8 @@ Data Ingestor (python):
 
 
 Completed items: 
-* 
+* Merra data visualisation
+* CI/CD 
+  [Refer branches: Auth-ci-pipeline, cache-ci-pipeline, client-ci-pipeline, data-ingestor-ci-pipeline]
+* Jetstream deployment [Refer link: http://149.165.156.154:30500/]
+* Implemented rabbitmq 
