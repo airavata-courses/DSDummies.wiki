@@ -74,4 +74,5 @@ We have used kubeadm to deploy it on Jetstream forming a k8 cluster, the databas
 The branch for these changes is : develop-MERRA2-visualization
 
 
-We have also implemented the RabbitMq changes on our system .
+We have also implemented the RabbitMq changes on our system but we are facing issues to deploy it on jet stream.
+The branch for rabbitmq changes is: develop-rabbitmq
