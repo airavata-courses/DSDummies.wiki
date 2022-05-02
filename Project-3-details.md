@@ -19,19 +19,19 @@ To test the messaging queue, local testing can be done. For testing locally, all
 
 Navigate to each of the folders and run the commands in order: 
 
-Frontend (reactjs):
+# Frontend (reactjs):
 * npm install
 * npm start
 
-Api Gateway (nodejs):
+# Api Gateway (nodejs):
 * npm install
 * node app.js
 
-Auth Service (nodejs)
+# Auth Service (nodejs)
 * npm install 
 * npm start
 
-Cache Service (Springboot):
+# Cache Service (Springboot):
 * Run as java application using eclipse
 
 # Data Ingestor (python):
