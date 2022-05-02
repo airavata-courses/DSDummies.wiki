@@ -34,7 +34,7 @@ Auth Service (nodejs)
 Cache Service (Springboot):
 * Run as java application using eclipse
 
-Data Ingestor (python):
+# Data Ingestor (python):
 * cd Data\Ingestor/
 * conda env create -f environment.yml (setting up virtual env)
 * conda activate nexrad-env (activating env)
@@ -43,7 +43,7 @@ Data Ingestor (python):
 
 
 
-Completed items: 
+# Completed items: 
 * Merra data visualisation
 * CI/CD 
   [Refer branches: Auth-ci-pipeline, cache-ci-pipeline, client-ci-pipeline, data-ingestor-ci-pipeline]
