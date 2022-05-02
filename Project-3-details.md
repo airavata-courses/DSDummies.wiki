@@ -1,4 +1,4 @@
-## Project 3 details
+## Integrating MERRA data, deploying on Jetstream and integration of messaging service in our microservices communications.
 
 It is deployed on Jetstream. The link to access it : 
 
