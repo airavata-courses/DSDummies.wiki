@@ -39,6 +39,9 @@ Now that your Rancher and cluster are done, login to the master node .
 ## Deploy cert-manager 
 > kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cert-manager.yaml
 
+check **kubectl get all -n cert-manager**
+
+All the pods should be in running phase. If not , there would be an error so check the kubectl logs to debug the issue. 
 
 
 ### Create ClusterIssuer
