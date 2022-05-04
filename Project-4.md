@@ -166,4 +166,4 @@ Follow step 4 and step 5 from this : https://dwops.com/blog/deploy-hashicorp-vau
 
 Check output for unsealed vault: 
 
-![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/vault/Unsealed%20Vault%20output%20.jpeg)
+![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/vault/Unsealed%20Vault%20output_Updated%20.jpeg)
