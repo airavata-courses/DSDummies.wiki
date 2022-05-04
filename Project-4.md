@@ -213,6 +213,12 @@ Changes to be made,
 3. Open custos-integration-services/tenant-management-service-parent/tenant-management-service/src/main/java/tasks/TenantActivationTask.java
 
    comment lines 225-249
+
+4.       In pom.xml, make sure you change these lines : 
+                <vault.scheme>http</vault.scheme>
+                <vault.host>vault.vault.svc.cluster.local</vault.host>
+                <vault.port>8200</vault.port>
+                <vault.uri>http://vault.vault.svc.cluster.local:8200</vault.uri>
    
  4. Create folder custos/artifacts in home directory of master and give 777 permission
 
