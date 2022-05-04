@@ -170,5 +170,11 @@ Check output for unsealed vault:
 
 ## Deploy mysql 
 
-> kubectl apply -f pv.yaml,pv1.yaml
-> helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
+>*  kubectl apply -f pv.yaml,pv1.yaml
+
+Check output : 
+
+![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/mysql/Pv%20output.jpeg)
+
+>*  helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
+
