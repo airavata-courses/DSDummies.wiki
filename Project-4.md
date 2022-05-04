@@ -135,3 +135,14 @@ Get admin password.
 Check output : 
 
 ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/consul/After%20deploying%20consul.jpeg)
+
+## Deploy vault
+
+> helm install vault hashicorp/vault --namespace vault -f values.yaml --version 0.10.0
+
+**Change hostname in ingress.yaml**
+
+**Deploy Ingress**
+``kubectl apply -f ingress.yaml -n vault
+
+Follow instructions in UI which is hosted on 443 to generate vault token.
