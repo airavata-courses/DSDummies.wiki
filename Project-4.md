@@ -155,7 +155,7 @@ At this point, your output should something like this :
 * In the next step , put the keys in the UI one by one to unseal the vault 
 
 After this step, your UI should look like : 
-![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/vault/Unsealed%20vault%20UI.jpeg)
+![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/vault/Unseaeld%20vault%20output.jpeg)
 
 The root_token to be used would be found at the end of the file you downloaded.
 
