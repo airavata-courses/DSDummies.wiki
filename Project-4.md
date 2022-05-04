@@ -122,7 +122,7 @@ Get admin password.
 
 **Store this password , it would be used in further steps **
 
-* Deploy Consul
+## Deploy Consul
 
 > helm repo add hashicorp https://helm.releases.hashicorp.com
 > Create directory /hashicorp/consul/data in each of your nodes,
