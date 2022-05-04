@@ -150,3 +150,11 @@ Check output :
 
 * In the next step , put the keys in the UI one by one to unseal the vault 
 The master token to be used would be found at the end of the file you downloaded.
+
+* Other way to do (if you don't want to follow through the UI instructions ):
+Follow step 4 and step 5 from this : https://dwops.com/blog/deploy-hashicorp-vault-on-kubernetes-using-helm/
+
+* You shall see the vault-0 pod in the vault namespace change from 0/1 to 1/1 Ready phase.
+
+Check output : 
+
