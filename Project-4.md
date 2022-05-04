@@ -10,6 +10,12 @@ Project 4
 ***
 To install Rancher please refer to our peer team Terra's writeup : https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1
 
+Only difference is that it is Jetstream 1 , so you would need to generate the ssh password yourself using 
+* sudo passwd "username"
+
+Replace your username in the above command.
+
+
 * Make a k8s cluster : Again refer to https://github.com/airavata-courses/terra/wiki/Step-2:-Setting-up-Kubernetes-cluster-using-Rancher
 
 
