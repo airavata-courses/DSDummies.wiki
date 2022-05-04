@@ -31,9 +31,9 @@ Now that your Rancher and cluster are done, login to the master node .
                https://helm.sh/docs/intro/install/
 
 
-git clone https://github.com/airavata-courses/DSDummies.git
+> git clone https://github.com/airavata-courses/DSDummies.git
 
-git checkout project-4
+> git checkout project-4
 
 ## Deploy cert-manager 
 > kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cert-manager.yaml
