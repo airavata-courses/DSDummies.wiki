@@ -16,6 +16,7 @@ Only difference is that it is Jetstream 1 , so you would need to generate the ss
 Replace your username in the above command.
 
 
+
 * Make a k8s cluster : Again refer to https://github.com/airavata-courses/terra/wiki/Step-2:-Setting-up-Kubernetes-cluster-using-Rancher
 
 
