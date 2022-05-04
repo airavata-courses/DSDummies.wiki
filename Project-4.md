@@ -22,3 +22,7 @@ Replace your username in the above command.
 Now that your Rancher and cluster are done, login to the master node .
 
 * Create Namespaces : Custos, Keycloak, Vault
+
+* Install helm:
+               https://helm.sh/docs/intro/install/
+
