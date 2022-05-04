@@ -31,3 +31,5 @@ Now that your Rancher and cluster are done, login to the master node .
                https://helm.sh/docs/intro/install/
 
 
+* Deploy cert-manager 
+
