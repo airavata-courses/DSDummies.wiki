@@ -58,8 +58,7 @@ check
 All the pods should be in running phase. If not , there would be an error so check the kubectl logs to debug the issue. 
 
 It should look like this : 
-https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/cert-manager/After%20installing%20cert_manager.jpeg
-
+![After cert-manager installation](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/cert-manager/After%20installing%20cert_manager.jpeg)
 ### Create ClusterIssuer
 
 > kubectl apply -f issuer.yaml
