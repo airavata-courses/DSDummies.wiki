@@ -214,7 +214,17 @@ Changes to be made,
 
    comment lines 225-249
    
- 4. Create folder custos in home directory of master and give 777 permission
+ 4. Create folder custos/artifacts in home directory of master and give 777 permission
+
+5. Create a new Jetstream instance where you shall be running the next steps as it doesn't works on local. 
+
+6. On the new instance , execute the following commands : 
+
+- sudo apt get install maven 
+- generate ssh-key with the command as the normal ssh private key doesn't works : 
+
+* ssh-keygen -t rsa -b 4096 -m pem
+
 
 - Login Docker
    `docker login`
