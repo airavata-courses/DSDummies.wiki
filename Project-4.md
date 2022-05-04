@@ -30,3 +30,4 @@ Now that your Rancher and cluster are done, login to the master node .
 * Install helm:
                https://helm.sh/docs/intro/install/
 
+
