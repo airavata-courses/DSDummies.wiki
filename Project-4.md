@@ -145,4 +145,8 @@ Check output :
 **Deploy Ingress**
 > kubectl apply -f ingress.yaml -n vault
 
-Follow instructions in UI which is hosted on 443 to generate vault token.
+* Follow instructions in UI which is hosted on 443 to generate vault token.
+* Put in 5 and 3 to initialize the keys. It would generate 5 keys, download the keys in the file .
+
+* In the next step , put the keys in the UI one by one to unseal the vault 
+The master token to be used would be found at the end of the file you downloaded.
