@@ -74,10 +74,13 @@ helm repo add bitnami https://charts.bitnami.com/bitnami
 Create three PVs for each mount point /bitnami/postgresql
 
 > * kubectl apply -f pv.yaml,pv1.yaml,pv2.yaml
+
+**Check output** : ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/keycloak/postgres/Check%20PV%20volumnes.jpeg)
 Then deploy postgresql
 
 > * helm install keycloak-db-postgresql bitnami/postgresql -f values.yaml -n keycloak --version 10.12.3
 
+Check output : ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/keycloak/postgres/After%20deploying%20postgres%20in%20keycloak%20namespace.jpeg)
 > * cd ..
 
 * kubectl create -f https://raw.githubusercontent.com/operator-framework/operator-lifecycle-manager/master/deploy/upstream/quickstart/crds.yaml
