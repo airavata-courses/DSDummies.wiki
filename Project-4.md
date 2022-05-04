@@ -178,3 +178,6 @@ Check output :
 
 >*  helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
 
+Check output : 
+
+![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/mysql/mysql_output.jpeg)
