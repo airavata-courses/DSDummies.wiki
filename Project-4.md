@@ -36,6 +36,19 @@ Now that your Rancher and cluster are done, login to the master node .
 
 > git checkout project-4
 
+On all the nodes , 
+sudo mkdir /bitnami
+sudo mkdir /bitnami/mysql
+sudo mkdir /bitnami/postgresql
+sudo mkdir /hashicorp
+sudo mkdir /hashicorp/consul
+sudo mkdir /hashicorp/consul/data
+
+chmod 777 -R /hashicorp
+
+Make sure you change the permissions for all directories for hashicorp/consul/data
+
+
 ## Deploy cert-manager 
 > kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cert-manager.yaml
 
@@ -43,6 +56,8 @@ check
 > **kubectl get all -n cert-manager**
 
 All the pods should be in running phase. If not , there would be an error so check the kubectl logs to debug the issue. 
+
+It should look like this : 
 
 
 ### Create ClusterIssuer
