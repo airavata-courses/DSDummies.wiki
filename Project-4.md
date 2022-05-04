@@ -20,6 +20,9 @@ Replace your username in the above command.
 * Make a k8s cluster : Again refer to https://github.com/airavata-courses/terra/wiki/Step-2:-Setting-up-Kubernetes-cluster-using-Rancher
 
 
+***
+
+
 Now that your Rancher and cluster are done, login to the master node .
 
 * Create Namespaces : Custos, Keycloak, Vault
