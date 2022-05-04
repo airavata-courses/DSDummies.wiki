@@ -143,6 +143,6 @@ Check output :
 **Change hostname in ingress.yaml**
 
 **Deploy Ingress**
-``kubectl apply -f ingress.yaml -n vault
+> kubectl apply -f ingress.yaml -n vault
 
 Follow instructions in UI which is hosted on 443 to generate vault token.
