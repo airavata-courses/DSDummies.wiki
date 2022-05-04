@@ -1,3 +1,7 @@
+## Updated Architecture Diagram 
+
+![Architecture Diagram](https://github.com/airavata-courses/DSDummies/blob/main/Documentation/Napkin%20Diag/updated_architecture.png)
+
 ## Integrating MERRA data, deploying on Jetstream and integration of messaging service in our microservices communications.
 
 It is deployed on Jetstream. The link to access it : 
