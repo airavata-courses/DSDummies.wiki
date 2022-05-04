@@ -109,7 +109,7 @@ Check output : ![](https://github.com/airavata-courses/DSDummies/blob/project-4/
 
 Check output : 
 
-https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/keycloak/postgres/After%20deploying%20postgres%20in%20keycloak%20namespace.jpeg
+![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/keycloak/postgres/After%20deploying%20postgres%20in%20keycloak%20namespace.jpeg)
 
 user: admin
 
