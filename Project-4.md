@@ -146,8 +146,7 @@ Check output :
 > kubectl apply -f ingress.yaml -n vault
 
 At this point, your output should something like this : 
-
-![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/vault/Unsealed%20Vault%20output%20.jpeg)
+![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/vault/Unseaeld%20vault%20output.jpeg)
 
 * Follow instructions in UI which is hosted on 443 to generate vault token.
 * Put in 5 and 3 to initialize the keys. It would generate 5 keys, download the keys in the file .
@@ -155,15 +154,13 @@ At this point, your output should something like this :
 * In the next step , put the keys in the UI one by one to unseal the vault 
 
 After this step, your UI should look like : 
-![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/vault/Unseaeld%20vault%20output.jpeg)
+![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/vault/Unsealed%20vault%20UI.jpeg)
 
 The root_token to be used would be found at the end of the file you downloaded.
 
 * Other way to do (if you don't want to follow through the UI instructions ):
 Follow step 4 and step 5 from this : https://dwops.com/blog/deploy-hashicorp-vault-on-kubernetes-using-helm/
 
-UI page shall look like this : 
-![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/vault/Unsealed%20vault%20UI.jpeg)
 
 * You shall see the vault-0 pod in the vault namespace change from 0/1 to 1/1 Ready phase.
 
