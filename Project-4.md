@@ -19,6 +19,7 @@ Replace your username in the above command.
 
 * Make a k8s cluster : Again refer to https://github.com/airavata-courses/terra/wiki/Step-2:-Setting-up-Kubernetes-cluster-using-Rancher
 
+While adding the nodes to the cluster, choose the **calico network**
 
 ***
 
