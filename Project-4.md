@@ -106,6 +106,11 @@ Check output : ![](https://github.com/airavata-courses/DSDummies/blob/project-4/
 * Replace hostname in ingress.yaml
 
 * kubectl apply -f ingress.yaml -n keycloak
+
+Check output : 
+
+https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/keycloak/postgres/After%20deploying%20postgres%20in%20keycloak%20namespace.jpeg
+
 user: admin
 
 Get admin password.
@@ -113,5 +118,6 @@ Get admin password.
 * kubectl get secret credential-custos-keycloak -o yaml -n keycloak
 
 * echo "passwordhere" | base64 --decode
+
 
 **Store this password , it would be used in further steps **
