@@ -918,3 +918,82 @@ Response:
     "message": "User Registered!"
 }
 ```
+
+
+### 2) Check if user exist:
+
+Endpoint: `/user-exist`
+
+Request Type: `POST`
+
+Request:
+
+```
+{
+    "username": "kapil_user1"
+}
+```
+
+Response:
+
+```
+{
+    "code": "success",
+    "message": true
+}
+```
+
+### 3) Check user access:
+
+Endpoint: `/user-access`
+
+Request Type: `POST`
+
+Request:
+
+```
+{
+    "username": "kapil_user"
+}
+```
+
+Response:
+
+```
+{
+    "code": "success",
+    "message": "Access for user kapil_user : False"
+}
+```
+
+### 4) Get user data:
+
+Endpoint: `/get-user`
+
+Request Type: `POST`
+
+Request:
+
+```
+{
+    "username": "kapil_user"
+}
+```
+
+Response:
+
+```
+{
+    "code": "success",
+    "message": {
+                "username: "kapil_user",
+                "first_name": "kapil_user",
+                "last_name": "ABC",
+                "email": "parth@gmail.com",
+                "realm_roles": "offline_access",
+                "realm_roles": "uma_authorization",
+                "state": "ACTIVE",
+                "creation_time": 1651617661171.0
+               }
+}
+```
