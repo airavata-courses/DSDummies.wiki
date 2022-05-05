@@ -894,9 +894,9 @@ For testing custos we created a RESTFUL flask API that interacts with the deploy
 
 ### 1) Register User:
 
-Endpoint: **/register-user**
+Endpoint: `/register-user`
 
-Request Type: [POST]
+Request Type: `POST`
 
 Request:
 
