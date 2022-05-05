@@ -271,17 +271,25 @@ Changes to be made,
 
 
 - Login Docker
-   `docker login`
+```   
+docker login
+```
 
 -  Build code
+```
     `mvn clean install -P container`
+```
 
 - Push code images to repo
+```
    `mvn dockerfile:push -P container`
+```
 
 -  deploy artifacts
+```
    `mvn antrun:run -P scp-to-remote`
-   
+```
+
 Custos deployed on dev : 
 ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/custos/Custos%20dev%20deployed.png)
 
@@ -310,7 +318,7 @@ Make these code changes in root pom.xml
 
 ```
 > identity-core-service
-> helm uninstall identity-core-service -n custos ```
+> helm uninstall identity-core-service -n custos 
 ```
 
 ```
