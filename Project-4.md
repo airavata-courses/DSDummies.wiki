@@ -398,8 +398,9 @@ POST https://{host_name}:30079/tenant-management/v1.0.0/status
 ```
 
 It should activate the tenant and the output should be : 
+```
 {
     "tenant_id": "10000000",
     "status": "ACTIVE"
 }
-
+```
