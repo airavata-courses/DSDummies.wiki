@@ -34,7 +34,7 @@ Now that your Rancher and cluster are done, login to the master node .
 ```
 git clone https://github.com/airavata-courses/DSDummies.git
 
-git checkout project-4
+git checkout custos-deploy-analysis
 
 cd CUSTOS/custos_deploy/
 ```
