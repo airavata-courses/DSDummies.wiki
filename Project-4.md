@@ -231,6 +231,12 @@ Check output :
 
 ## Deploy custos
 
+**Label this for all your nodes in the cluster, replace node_name with all your cluster nodes **
+
+```
+kubectl label nodes node_name custosServiceWorker="enabled"
+```
+
 On master node, execute these steps : 
 
 ```
