@@ -53,7 +53,7 @@ chmod 777 -R /hashicorp
 ```
 
 Make sure you change the permissions for all directories for hashicorp/consul/data
-
+### Also, whichever service you're deploying , always go into that service directory before executing the steps.
 
 ## Deploy cert-manager 
 ```
@@ -156,6 +156,7 @@ Get admin password.
 ## Deploy Consul
 
 ```
+>* cd consul
 >*  helm repo add hashicorp https://helm.releases.hashicorp.com
 ```
 
@@ -175,6 +176,7 @@ Check output :
 ## Deploy vault
 
 ```
+> cd vault
 > helm install vault hashicorp/vault --namespace vault -f values.yaml --version 0.10.0
 ```
 
@@ -208,7 +210,10 @@ Check output for unsealed vault:
 
 ## Deploy mysql 
 
->*  kubectl apply -f pv.yaml,pv1.yaml
+```
+cd mysql
+kubectl apply -f pv.yaml,pv1.yaml
+```
 
 Check output : 
 
@@ -376,5 +381,25 @@ Post Request to register tenant https://{hostname}:30079/tenant-management/v1.0.
 ```
 
 
+Open secret in vault, edit 100000 and change supertenant to "true".
 
+Set supertenant to active.
+
+POST https://{host_name}:30079/tenant-management/v1.0.0/status
+
+```
+{
+"client_id":"{client id you got in response to last POST request}",
+"status":"ACTIVE",
+"super_tenant":true,
+"updatedBy":"{admin_username}"
+}
+
+```
+
+It should activate the tenant and the output should be : 
+{
+    "tenant_id": "10000000",
+    "status": "ACTIVE"
+}
 
