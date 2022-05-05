@@ -31,14 +31,17 @@ Now that your Rancher and cluster are done, login to the master node .
 * Install helm:
                **https://helm.sh/docs/intro/install/**
 
-
+```
 > git clone https://github.com/airavata-courses/DSDummies.git
 
 > git checkout project-4
 
 cd CUSTOS/custos_deploy/
+```
 
 On all the nodes , 
+
+```
 sudo mkdir /bitnami
 sudo mkdir /bitnami/mysql
 sudo mkdir /bitnami/postgresql
@@ -47,12 +50,19 @@ sudo mkdir /hashicorp/consul
 sudo mkdir /hashicorp/consul/data
 
 chmod 777 -R /hashicorp
+```
 
 Make sure you change the permissions for all directories for hashicorp/consul/data
 
 
 ## Deploy cert-manager 
+```
+cd cert-manager
+```
+
+```
 > kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cert-manager.yaml
+```
 
 check output: 
 > **kubectl get all -n cert-manager**
@@ -72,7 +82,14 @@ It should look like this :
 ## Deploy keycloak 
 
 ```
+cd ..
+cd keycloak
+```
 helm repo add bitnami https://charts.bitnami.com/bitnami
+```
+
+```
+cd postgres
 ```
 
 * Create PVs
@@ -92,9 +109,10 @@ Then deploy postgresql
 ```
 
 Check output : ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/keycloak/postgres/After%20deploying%20postgres%20in%20keycloak%20namespace.jpeg)
-> * cd ..
 
 ```
+* cd ..
+
 * kubectl create -f https://raw.githubusercontent.com/operator-framework/operator-lifecycle-manager/master/deploy/upstream/quickstart/crds.yaml
 
 * kubectl create -f https://raw.githubusercontent.com/operator-framework/operator-lifecycle-manager/master/deploy/upstream/quickstart/olm.yaml
