@@ -84,7 +84,6 @@ It should look like this :
 ```
 cd ..
 cd keycloak
-```
 helm repo add bitnami https://charts.bitnami.com/bitnami
 ```
 
