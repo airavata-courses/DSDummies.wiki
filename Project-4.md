@@ -245,6 +245,9 @@ Changes to be made,
    `mvn antrun:run -P scp-to-remote`
    
 Custos deployed on dev : 
+![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/custos/Custos%20dev%20deployed.png)
+
+Custos deployed with 2 staging and rest dev pods : 
 
 ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/custos/Custos%20Deployed%20with%202%20staging%20and%20rest%20dev.png)
 
