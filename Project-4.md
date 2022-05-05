@@ -344,7 +344,7 @@ Make these code changes in root pom.xml
 
 
 ```
-cd iam-admin-cc-service/
+cd iam-admin-core-service/
 sudo mvn clean install -P container
 sudo mvn dockerfile:push -P container
 sudo mvn antrun:run -P scp-to-remote
