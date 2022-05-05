@@ -887,3 +887,34 @@ Access for user umang : True
 Access for user prerna : True
 ```
 
+
+# Custos Testing
+
+For testing custos we created a RESTFUL flask API that interacts with the deployed tenant. For our analysis we have exposed four endpoints:
+
+### 1) Register User:
+
+Endpoint: [/register-user]
+
+Request Type: [POST]
+
+Request:
+
+```
+{
+    "username": "kapil_user1",
+    "first_name": "kapil_user",
+    "last_name": "abc",
+    "password": "12345678",
+    "email": "parth@gmail.com"
+}
+```
+
+Response:
+
+```
+{
+    "code": "success",
+    "message": "User Registered!"
+}
+```
