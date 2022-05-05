@@ -205,7 +205,17 @@ Check output :
 
 ## Deploy custos
 
-Parameters to be added
+On master node, execute these steps : 
+
+```
+kubectl delete all --all -n ingress-nginx
+
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.44.0/deploy/static/provider/baremetal/deploy.yaml
+```
+
+Now make these code changes on a spare VM on Jetstream: 
+
+Parameters to be added in root pom.xml
 
 ```
 UserProfile: dev
@@ -268,6 +278,11 @@ Changes to be made,
 Custos deployed on dev : 
 ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/custos/Custos%20dev%20deployed.png)
 
+Run the following command now once your dev custos pods are running : 
+
+```
+helm install cluster-management-core-service /home/ssh_user/custos/artifacts/cluster-management-core-service-1.1-SNAPSHOT.tgz -n keycloak
+```
 
 7. Delete the following 2 services now which are deployed on dev: 
 > iam-admin-core-service : 
