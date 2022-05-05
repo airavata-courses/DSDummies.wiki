@@ -215,6 +215,13 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/cont
 
 Now make these code changes on a spare VM on Jetstream: 
 
+```
+git clone https://github.com/apache/airavata-custos.git
+cd airavata-custos
+git checkout develop
+
+```
+
 Parameters to be added in root pom.xml
 
 ```
@@ -302,8 +309,8 @@ Make these code changes in root pom.xml
 ```
 
 ```
-> identity-core-service```
-> * helm uninstall identity-core-service -n custos ```
+> identity-core-service
+> helm uninstall identity-core-service -n custos ```
 ```
 
 ```
