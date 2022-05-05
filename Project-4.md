@@ -425,7 +425,7 @@ It should activate the tenant and the output should be :
 
 We used Custos Sharing Service to impose fine-grained authorization to protect resources and provide specific permissions for users and groups to access a protected resource.
 
-We referred to Custos documentation for achieving this: (https://cwiki.apache.org/confluence/display/CUSTOS/PEARC21%253ACustos+SDK+Hands-On+Exercises)
+We referred to [Custos documentation](https://cwiki.apache.org/confluence/display/CUSTOS/PEARC21%253ACustos+SDK+Hands-On+Exercises) for achieving this: 
 
 ### For setting up the Custos SDK run the code given below with the mentioned changes:
 * Custos ID (custos_client_id)
