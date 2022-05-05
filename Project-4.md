@@ -54,35 +54,47 @@ Make sure you change the permissions for all directories for hashicorp/consul/da
 ## Deploy cert-manager 
 > kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cert-manager.yaml
 
-check 
+check output: 
 > **kubectl get all -n cert-manager**
 
 All the pods should be in running phase. If not , there would be an error so check the kubectl logs to debug the issue. 
 
 It should look like this : 
 ![After cert-manager installation](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/cert-manager/After%20installing%20cert_manager.jpeg)
+
+
 ### Create ClusterIssuer
 
+```
 > kubectl apply -f issuer.yaml
-
+```
 
 ## Deploy keycloak 
 
+```
 helm repo add bitnami https://charts.bitnami.com/bitnami
+```
 
 * Create PVs
 Create three PVs for each mount point /bitnami/postgresql
 
+```
 > * kubectl apply -f pv.yaml,pv1.yaml,pv2.yaml
+```
 
-**Check output** : ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/keycloak/postgres/Check%20PV%20volumnes.jpeg)
+**Check output** :
+
+![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/keycloak/postgres/Check%20PV%20volumnes.jpeg)
 Then deploy postgresql
 
+```
 > * helm install keycloak-db-postgresql bitnami/postgresql -f values.yaml -n keycloak --version 10.12.3
+```
 
 Check output : ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/keycloak/postgres/After%20deploying%20postgres%20in%20keycloak%20namespace.jpeg)
 > * cd ..
 
+```
 * kubectl create -f https://raw.githubusercontent.com/operator-framework/operator-lifecycle-manager/master/deploy/upstream/quickstart/crds.yaml
 
 * kubectl create -f https://raw.githubusercontent.com/operator-framework/operator-lifecycle-manager/master/deploy/upstream/quickstart/olm.yaml
@@ -106,6 +118,7 @@ Check output : ![](https://github.com/airavata-courses/DSDummies/blob/project-4/
 * Replace hostname in ingress.yaml
 
 * kubectl apply -f ingress.yaml -n keycloak
+```
 
 Check output : 
 
@@ -115,22 +128,28 @@ user: admin
 
 Get admin password.
 
+```
 * kubectl get secret credential-custos-keycloak -o yaml -n keycloak
 
 * echo "passwordhere" | base64 --decode
-
+```
 
 **Store this password , it would be used in further steps **
 
 ## Deploy Consul
 
+```
 >*  helm repo add hashicorp https://helm.releases.hashicorp.com
->* Create directory /hashicorp/consul/data in each of your nodes,
+```
 
+>* Create directory /hashicorp/consul/data in each of your nodes
+
+```
 >*  sudo chmod 777 -R hashichorp
 >*  kubectl apply -f pv.yaml,pv1.yaml
 > kubectl apply -f storage.yaml
 > helm install consul hashicorp/consul --version 0.31.1 -n vault --values config.yaml
+```
 
 Check output : 
 
@@ -138,7 +157,9 @@ Check output :
 
 ## Deploy vault
 
+```
 > helm install vault hashicorp/vault --namespace vault -f values.yaml --version 0.10.0
+```
 
 **Change hostname in ingress.yaml**
 
@@ -188,16 +209,16 @@ Parameters to be added
 
 ```
 UserProfile: dev
-Hostname: js-168-203.jetstream-cloud.org
-SSH_user: shubham
-SSH_user_password: pass123
+Hostname: {Hostname}
+SSH_user: {user}
+SSH_user_password: {your passwd}
 SSH_key: your key path
 Keycloak_username: admin 
 Keycloak_password: keycloak_pass
 vault_token: vault_token
 MYSQL_user: user
 MYSQL_password: pass
-docker_repo: scapsulators
+docker_repo: {your docker hub repo }
 ```
 
 Changes to be made, 
@@ -247,10 +268,65 @@ Changes to be made,
 Custos deployed on dev : 
 ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/custos/Custos%20dev%20deployed.png)
 
+
+7. Delete the following 2 services now which are deployed on dev: 
+> iam-admin-core-service : 
+
+Make these code changes in root pom.xml
+
+* <spring.profiles.active>staging</spring.profiles.active>
+
+
+> * helm uninstall iam-admin-core-service -n custos 
+
+```
+* cd iam-admin-cc-service/
+ > sudo mvn clean install -P container
+ > sudo mvn dockerfile:push -P container
+ > sudo mvn antrun:run -P scp-to-remote
+```
+
+```
+> identity-core-service```
+> * helm uninstall identity-core-service -n custos ```
+```
+
+```
+* cd identity-core-service/
+ > sudo mvn clean install -P container
+ > sudo mvn dockerfile:push -P container
+ > sudo mvn antrun:run -P scp-to-remote
+```
 Custos deployed with 2 staging and rest dev pods : 
 
 ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/custos/Custos%20Deployed%20with%202%20staging%20and%20rest%20dev.png)
 
+
+## Final step 
+
+* Enable new engines named "secret" select v1 and "resourcesecret" also with v1.
+Post Request to register tenant https://{hostname}:30079/tenant-management/v1.0.0/oauth2/tenant
+
+```
+{
+    ``"client_name":"dsdummiesproj",``
+    ``"requester_email":"umasharm@iu.edu",``
+    ``"admin_username":"umang",``
+    ``"admin_first_name":"Umang",``
+    ``"admin_last_name":"Sharma",``
+    ``"admin_email":"umasharm@iu.edu",``
+    ``"contacts":["umangmsharma@gmail.com","email2@gmail.com"],``
+    ``"redirect_uris":["http://localhost:8080/callback*",``
+    ``"{hostname}/callback*"],``
+    ``"scope":"openid profile email org.cilogon.userinfo",``
+    ``"domain":"{hostname}",``
+    ``"admin_password":"dsdummies",``
+    ``"client_uri":"https:{hostname}",``
+    ``"logo_uri":"https:{hostname}",``
+    ``"application_type":"web",``
+    ``"comment":"Custos super tenant for production"``
+}
+```
 
 
 
