@@ -246,8 +246,7 @@ Changes to be made,
    
 Custos deployed on dev : 
 
-![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/custos/Custos%20dev%20deployed.png)
-
+![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/custos/Custos%20Deployed%20with%202%20staging%20and%20rest%20dev.png)
 
 
 
