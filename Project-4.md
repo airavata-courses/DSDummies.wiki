@@ -32,9 +32,9 @@ Now that your Rancher and cluster are done, login to the master node .
                **https://helm.sh/docs/intro/install/**
 
 ```
-> git clone https://github.com/airavata-courses/DSDummies.git
+git clone https://github.com/airavata-courses/DSDummies.git
 
-> git checkout project-4
+git checkout project-4
 
 cd CUSTOS/custos_deploy/
 ```
@@ -95,7 +95,7 @@ cd postgres
 Create three PVs for each mount point /bitnami/postgresql
 
 ```
-> * kubectl apply -f pv.yaml,pv1.yaml,pv2.yaml
+kubectl apply -f pv.yaml,pv1.yaml,pv2.yaml
 ```
 
 **Check output** :
@@ -104,37 +104,37 @@ Create three PVs for each mount point /bitnami/postgresql
 Then deploy postgresql
 
 ```
-> * helm install keycloak-db-postgresql bitnami/postgresql -f values.yaml -n keycloak --version 10.12.3
+helm install keycloak-db-postgresql bitnami/postgresql -f values.yaml -n keycloak --version 10.12.3
 ```
 
 Check output : ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/keycloak/postgres/After%20deploying%20postgres%20in%20keycloak%20namespace.jpeg)
 
 ```
-* cd ..
+cd ..
 
-* kubectl create -f https://raw.githubusercontent.com/operator-framework/operator-lifecycle-manager/master/deploy/upstream/quickstart/crds.yaml
+kubectl create -f https://raw.githubusercontent.com/operator-framework/operator-lifecycle-manager/master/deploy/upstream/quickstart/crds.yaml
 
-* kubectl create -f https://raw.githubusercontent.com/operator-framework/operator-lifecycle-manager/master/deploy/upstream/quickstart/olm.yaml
+kubectl create -f https://raw.githubusercontent.com/operator-framework/operator-lifecycle-manager/master/deploy/upstream/quickstart/olm.yaml
 
-* git clone https://github.com/keycloak/keycloak-operator
+git clone https://github.com/keycloak/keycloak-operator
 
-* cp operator.yaml keycloak-operator/deploy/
+cp operator.yaml keycloak-operator/deploy/
 
-* cd keycloak-operator
+cd keycloak-operator
 
-* make cluster/prepare
+make cluster/prepare
 
-* kubectl apply -f deploy/operator.yaml -n keycloak
+kubectl apply -f deploy/operator.yaml -n keycloak
 
-* cd ..
+cd ..
 
-* kubectl apply -f keycloak-db-secret.yaml -n keycloak
+kubectl apply -f keycloak-db-secret.yaml -n keycloak
 
-* kubectl apply -f custos-keycloak.yaml -n keycloak
+kubectl apply -f custos-keycloak.yaml -n keycloak
 
 * Replace hostname in ingress.yaml
 
-* kubectl apply -f ingress.yaml -n keycloak
+kubectl apply -f ingress.yaml -n keycloak
 ```
 
 Check output : 
@@ -146,9 +146,9 @@ user: admin
 Get admin password.
 
 ```
-* kubectl get secret credential-custos-keycloak -o yaml -n keycloak
+kubectl get secret credential-custos-keycloak -o yaml -n keycloak
 
-* echo "passwordhere" | base64 --decode
+echo "passwordhere" | base64 --decode
 ```
 
 **Store this password , it would be used in further steps **
@@ -156,17 +156,17 @@ Get admin password.
 ## Deploy Consul
 
 ```
->* cd consul
->*  helm repo add hashicorp https://helm.releases.hashicorp.com
+cd consul
+helm repo add hashicorp https://helm.releases.hashicorp.com
 ```
 
 >* Create directory /hashicorp/consul/data in each of your nodes
 
 ```
->*  sudo chmod 777 -R hashichorp
->*  kubectl apply -f pv.yaml,pv1.yaml
-> kubectl apply -f storage.yaml
-> helm install consul hashicorp/consul --version 0.31.1 -n vault --values config.yaml
+sudo chmod 777 -R hashichorp
+kubectl apply -f pv.yaml,pv1.yaml
+kubectl apply -f storage.yaml
+helm install consul hashicorp/consul --version 0.31.1 -n vault --values config.yaml
 ```
 
 Check output : 
@@ -176,14 +176,16 @@ Check output :
 ## Deploy vault
 
 ```
-> cd vault
-> helm install vault hashicorp/vault --namespace vault -f values.yaml --version 0.10.0
+cd vault
+helm install vault hashicorp/vault --namespace vault -f values.yaml --version 0.10.0
 ```
 
 **Change hostname in ingress.yaml**
 
 **Deploy Ingress**
-> kubectl apply -f ingress.yaml -n vault
+```
+kubectl apply -f ingress.yaml -n vault
+```
 
 At this point, your output should something like this : 
 ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/vault/Unseaeld%20vault%20output.jpeg)
@@ -219,7 +221,9 @@ Check output :
 
 ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/mysql/Pv%20output.jpeg)
 
->*  helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
+```
+helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
+```
 
 Check output : 
 
@@ -309,7 +313,7 @@ docker login
 
 -  deploy artifacts
 ```
-   `mvn antrun:run -P scp-to-remote`
+   mvn antrun:run -P scp-to-remote`
 ```
 
 Custos deployed on dev : 
@@ -321,34 +325,39 @@ Run the following command now once your dev custos pods are running :
 helm install cluster-management-core-service /home/ssh_user/custos/artifacts/cluster-management-core-service-1.1-SNAPSHOT.tgz -n keycloak
 ```
 
-7. Delete the following 2 services now which are deployed on dev: 
-> iam-admin-core-service : 
+7. Delete the following services step by now (which are deployed on dev): 
+> iam-admin-core-service(On Master node) : 
+
+```
+ helm uninstall iam-admin-core-service -n custos 
+```
 
 Make these code changes in root pom.xml
 
 * <spring.profiles.active>staging</spring.profiles.active>
 
 
-> * helm uninstall iam-admin-core-service -n custos 
-
 ```
-* cd iam-admin-cc-service/
- > sudo mvn clean install -P container
- > sudo mvn dockerfile:push -P container
- > sudo mvn antrun:run -P scp-to-remote
+cd iam-admin-cc-service/
+sudo mvn clean install -P container
+sudo mvn dockerfile:push -P container
+sudo mvn antrun:run -P scp-to-remote
 ```
 
+
+> identity-core-service(on master node)
+
 ```
-> identity-core-service
-> helm uninstall identity-core-service -n custos 
+helm uninstall identity-core-service -n custos 
 ```
 
 ```
-* cd identity-core-service/
- > sudo mvn clean install -P container
- > sudo mvn dockerfile:push -P container
- > sudo mvn antrun:run -P scp-to-remote
+cd identity-core-service/
+sudo mvn clean install -P container
+sudo mvn dockerfile:push -P container
+sudo mvn antrun:run -P scp-to-remote
 ```
+
 Custos deployed with 2 staging and rest dev pods : 
 
 ![](https://github.com/airavata-courses/DSDummies/blob/project-4/CUSTOS/custos_deploy/custos/Custos%20Deployed%20with%202%20staging%20and%20rest%20dev.png)
